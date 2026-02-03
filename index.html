@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Khushi Gupta ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: linear-gradient(to top, #ffdde1, #ee9ca7);
+  overflow-x: hidden;
+}
+
+/* Heart Rain */
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear infinite;
+  color: red;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 320px;
+}
+
+.popup-content h2 {
+  color: #c2185b;
+}
+
+.popup-content button {
+  background: #c2185b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+/* Main Content */
+.container {
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #c2185b;
+  font-size: 2.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #4a0033;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.couple img {
+  width: 260px;
+  margin-top: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h2>💖 I Love You Khushi 💖</h2>
+    <p>You are my happiness, my heart & my forever.</p>
+    <button onclick="closePopup()">❤️ Forever Us ❤️</button>
+  </div>
+</div>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://files.catbox.moe/td6c6p.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <h1>Khushi Gupta ❤️</h1>
+
+  <p>
+    Khushi, every moment with you feels like a beautiful song.  
+    Your smile lights up my darkest days and your love completes me.  
+    <br><br>
+    I promise to stand by you, love you endlessly, and make you smile forever. 💕
+  </p>
+
+  <div class="couple">
+    <img src="https://i.pinimg.com/564x/3e/7b/9f/3e7b9fbd48c9d1e39dbeac8b4aaf2e6f.jpg">
+  </div>
+</div>
+
+<script>
+// Popup close
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+
+// Heart rain
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (2 + Math.random() * 3) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
